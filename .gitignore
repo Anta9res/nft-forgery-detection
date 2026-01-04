@@ -1,0 +1,108 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+
+# Data (large files)
+data/raw/real/*.png
+data/raw/fake*/*.png
+data/processed/
+data/features/
+models/saved/*.pth
+models/saved/*.joblib
+models/saved/dcgan/
+models/saved/dcgan_v3/
+
+# Logs
+logs/
+!gpu_workplace/training.log
+
+# Results (keep structure, ignore large files)
+results/logs/*.json
+results/logs/*.txt
+figures/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+.cache/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Project specific
+.cursor/
+gpu_workplace/
+deploy/
+*.zip
+*.tar.gz
+models/fatformer/
+
+# Documents (only keep README.md)
+*.md
+!README.md
+!demo_v2/README.md
+*.pdf
+*.docx
+*.txt
+!requirements.txt
+!demo_v2/requirements.txt
+!demo_v2/sample_images/*.json
+
+# Videos and large files
+*.mp4
+*.avi
+*.mov
+*.ipynb
+
+# Demo results
+demo_v2/results/
+demo_v2/saved_models/
+
+# Keep important files
+!requirements.txt
+!README.md
+!demo_v2/requirements.txt
+!demo_v2/README.md
+!demo_v2/sample_images/*.png
+!demo_v2/sample_images/*.json

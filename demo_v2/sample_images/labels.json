@@ -1,0 +1,26 @@
+{
+  "real_001.png": {
+    "label": "real",
+    "source": "real_09775.png"
+  },
+  "real_002.png": {
+    "label": "real",
+    "source": "real_08694.png"
+  },
+  "fake_001.png": {
+    "label": "fake",
+    "source": "fake_08517.png"
+  },
+  "fake_002.png": {
+    "label": "fake",
+    "source": "fake_09029.png"
+  },
+  "fake_003.png": {
+    "label": "fake",
+    "source": "fake_08967.png"
+  },
+  "fake_004.png": {
+    "label": "fake",
+    "source": "fake_08923.png"
+  }
+}
